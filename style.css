@@ -370,7 +370,102 @@ Animations
 /* ===========================
 Responsive
 =========================== */
+/* ===========================
+Gallery Section
+=========================== */
 
+#gallery{
+
+    min-height:100vh;
+
+    padding:80px 40px;
+
+    background:linear-gradient(
+    180deg,
+    #ffeff7,
+    #fff7fb);
+
+    text-align:center;
+}
+
+.gallery-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:70px;
+
+    color:#ff4d88;
+
+    margin-bottom:10px;
+}
+
+.gallery-subtitle{
+
+    font-size:20px;
+
+    color:#777;
+
+    margin-bottom:50px;
+}
+
+.gallery-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+}
+
+.gallery-image{
+
+    width:300px;
+
+    height:400px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:5px solid white;
+
+    box-shadow:
+    0 15px 35px rgba(255,105,180,.2);
+
+    transition:.4s;
+}
+
+.gallery-image:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 20px 45px rgba(255,105,180,.35);
+}
+
+/* ===========================
+Responsive Gallery
+=========================== */
+
+@media(max-width:768px){
+
+    .gallery-title{
+
+        font-size:50px;
+    }
+
+    .gallery-image{
+
+        width:90%;
+
+        height:auto;
+    }
+
+}
 @media(max-width:768px){
 
     .glass-card{
